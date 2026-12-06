@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 180" width="420" height="180" role="img" aria-label="TCP vs UDP video streaming packet flow diagram">
+  <rect width="420" height="180" rx="12" fill="#0F223D"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="18" y="28" font-size="12" font-weight="700" fill="#E2E8F0">TCP (Reliable Stream) vs. UDP (Low-Latency Datagrams)</text>
+    <!-- Sender & Receiver nodes -->
+    <rect x="20" y="50" width="76" height="106" rx="8" fill="#1B365D" stroke="#2E86AB" stroke-width="1.5"/>
+    <text x="58" y="98" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">Sender</text>
+    <text x="58" y="116" text-anchor="middle" font-size="10" fill="#94A3B8">JPEG Frame</text>
+    <rect x="324" y="50" width="76" height="106" rx="8" fill="#1B365D" stroke="#2E86AB" stroke-width="1.5"/>
+    <text x="362" y="98" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">Receiver</text>
+    <text x="362" y="116" text-anchor="middle" font-size="10" fill="#94A3B8">OpenCV</text>
+    <!-- TCP track -->
+    <line x1="98" y1="74" x2="314" y2="74" stroke="#2E86AB" stroke-width="2.5"/>
+    <polygon points="314,69 323,74 314,79" fill="#2E86AB"/>
+    <rect x="136" y="61" width="144" height="24" rx="5" fill="#2E86AB"/>
+    <text x="208" y="77" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">4B Len + TCP Stream + ACK</text>
+    <!-- UDP track -->
+    <line x1="98" y1="126" x2="314" y2="126" stroke="#D95F43" stroke-width="2.5" stroke-dasharray="6 4"/>
+    <polygon points="314,121 323,126 314,131" fill="#D95F43"/>
+    <rect x="116" y="113" width="44" height="24" rx="4" fill="#D95F43"/>
+    <text x="138" y="129" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">Frag 1</text>
+    <rect x="172" y="113" width="44" height="24" rx="4" fill="#D95F43"/>
+    <text x="194" y="129" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">Frag 2</text>
+    <rect x="228" y="113" width="66" height="24" rx="4" fill="#E8A838"/>
+    <text x="261" y="129" text-anchor="middle" font-size="10" font-weight="700" fill="#0F223D">&lt;1500B MTU</text>
+  </g>
+</svg>

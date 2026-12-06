@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Academic portfolio of Zexu Feng (Student ID: 2468496), BSc Data Science and Big Data Technology at Xi'an Jiaotong-Liverpool University (XJTLU).">
+  <meta name="author" content="Zexu Feng">
+  <title>Zexu Feng (2468496) | Academic Portfolio — XJTLU Data Science &amp; Distributed Computing</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Zexu Feng Home">
+        <span class="brand-mark">ZF</span>
+        <span class="brand-text">
+          <strong>Zexu Feng</strong>
+          <small>ID 2468496 · XJTLU</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="primary-nav" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Coursework</a>
+        <a href="#architecture">Protocol Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          id="theme-toggle"
+          class="theme-toggle"
+          aria-label="Toggle dark and light theme"
+          aria-pressed="false"
+        >
+          <span class="theme-icon" id="theme-icon" aria-hidden="true">☀</span>
+          <span class="theme-label" id="theme-label">Light</span>
+        </button>
+        <button
+          type="button"
+          id="menu-toggle"
+          class="menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero & Academic Profile -->
+    <section class="hero" id="about">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow-row">
+            <span class="pill pill-accent">CSI205TC Portfolio</span>
+            <span class="pill">BSc Data Science &amp; Big Data Technology</span>
+          </div>
+          <h1>Zexu Feng</h1>
+          <p class="hero-subtitle">
+            Undergraduate Researcher &amp; Systems Engineer at
+            <strong>Xi'an Jiaotong-Liverpool University (XJTLU)</strong>,
+            focused on computer networks, distributed data processing, and applied machine learning.
+          </p>
+          <p class="hero-bio">
+            My coursework spans end-to-end network protocol analysis (TCP/UDP socket streaming,
+            Anycast DNS, TLS 1.3, and Wireshark packet dissection) alongside scalable distributed
+            computing pipelines built with Python, Apache Hadoop (HDFS/YARN), and Apache Spark (PySpark &amp; MLlib).
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">Explore Coursework</a>
+            <a class="btn btn-outline" href="https://github.com/ZevonF" target="_blank" rel="noopener noreferrer">GitHub (@ZevonF)</a>
+          </div>
+
+          <dl class="quick-stats" aria-label="Academic Profile Summary">
+            <div class="stat-item">
+              <dt>Student ID</dt>
+              <dd>2468496</dd>
+            </div>
+            <div class="stat-item">
+              <dt>Focus Areas</dt>
+              <dd>Networking &amp; Distributed Systems</dd>
+            </div>
+            <div class="stat-item">
+              <dt>Hosting</dt>
+              <dd>GitHub Pages (HTTPS / Anycast)</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual">
+          <div class="avatar-card">
+            <img
+              src="assets/avatar.svg"
+              alt="Geometric academic monogram for Zexu Feng, XJTLU Student ID 2468496"
+              width="320"
+              height="320"
+              class="avatar-img"
+            >
+            <div class="avatar-caption">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Live at <code>https://zevonf.github.io</code></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Core Competencies</span>
+          <h2>Technical Skills &amp; Tooling</h2>
+          <p>Systems, networking, and distributed computing stack validated across laboratory and coursework experiments.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <h3>Networking &amp; Protocols</h3>
+            <p class="skill-desc">Transport-layer socket programming, packet capture dissection, and internet path diagnostics.</p>
+            <ul class="tag-list">
+              <li>TCP / UDP Sockets</li>
+              <li>Wireshark &amp; tshark 3.2.3</li>
+              <li>DNS / TLS 1.3 / HTTP/2</li>
+              <li>ARP / ICMP / Traceroute</li>
+            </ul>
+            <div class="meter-row">
+              <span>Proficiency</span>
+              <strong>92%</strong>
+            </div>
+            <div class="meter-track"><div class="meter-fill" style="width: 92%"></div></div>
+          </article>
+
+          <article class="skill-card">
+            <h3>Distributed Computing</h3>
+            <p class="skill-desc">Fault-tolerant storage, batch MapReduce execution, and in-memory DAG computation.</p>
+            <ul class="tag-list">
+              <li>Apache Hadoop 3.3.6</li>
+              <li>HDFS &amp; YARN Streaming</li>
+              <li>Apache Spark 3.5.7</li>
+              <li>Docker &amp; WSL2 Ubuntu</li>
+            </ul>
+            <div class="meter-row">
+              <span>Proficiency</span>
+              <strong>90%</strong>
+            </div>
+            <div class="meter-track"><div class="meter-fill fill-teal" style="width: 90%"></div></div>
+          </article>
+
+          <article class="skill-card">
+            <h3>Data Science &amp; ML</h3>
+            <p class="skill-desc">Leakage-free feature pipelines, multiclass modelling, and empirical performance benchmarking.</p>
+            <ul class="tag-list">
+              <li>Python 3.13 / NumPy / Pandas</li>
+              <li>Spark MLlib (pyspark.ml)</li>
+              <li>scikit-learn &amp; OpenCV</li>
+              <li>Matplotlib / Publication Plots</li>
+            </ul>
+            <div class="meter-row">
+              <span>Proficiency</span>
+              <strong>94%</strong>
+            </div>
+            <div class="meter-track"><div class="meter-fill fill-coral" style="width: 94%"></div></div>
+          </article>
+
+          <article class="skill-card">
+            <h3>Web &amp; Software Engineering</h3>
+            <p class="skill-desc">Standards-compliant static web delivery, modular Python CLI design, and reproducible workflows.</p>
+            <ul class="tag-list">
+              <li>Semantic HTML5 &amp; CSS3</li>
+              <li>Vanilla ES6 JavaScript</li>
+              <li>Git &amp; GitHub Pages</li>
+              <li>LaTeX Technical Reporting</li>
+            </ul>
+            <div class="meter-row">
+              <span>Proficiency</span>
+              <strong>88%</strong>
+            </div>
+            <div class="meter-track"><div class="meter-fill fill-amber" style="width: 88%"></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Coursework & Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header header-with-controls">
+          <div>
+            <span class="section-tag">CSI205TC Coursework Portfolio</span>
+            <h2>Selected Engineering Projects</h2>
+            <p>End-to-end implementations across networking, MapReduce, distributed engines, and Spark MLlib.</p>
+          </div>
+          <div class="filter-group" role="group" aria-label="Filter projects by domain">
+            <button type="button" class="filter-btn active" data-filter="all">All (4)</button>
+            <button type="button" class="filter-btn" data-filter="networking">Networking</button>
+            <button type="button" class="filter-btn" data-filter="distributed">Distributed</button>
+            <button type="button" class="filter-btn" data-filter="ml">Machine Learning</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <article class="project-card" data-category="networking">
+            <img
+              src="assets/project-streaming.svg"
+              alt="Diagram comparing TCP framed streaming and UDP fragmented datagrams"
+              width="420"
+              height="180"
+              class="project-thumb"
+            >
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge-navy">Question 1</span>
+                <span class="meta-text">Python · OpenCV · Wireshark</span>
+              </div>
+              <h3>Real-Time Video Streaming: TCP vs. UDP</h3>
+              <p>
+                Implemented framed TCP streaming (4-byte network-order length headers) and MTU-aware
+                UDP application-layer fragmentation, evaluated under controlled packet loss and jitter
+                via an impairment proxy and Wireshark 3.2.3 dissection.
+              </p>
+              <ul class="project-highlights">
+                <li>Zero-corruption TCP delivery vs. low-latency connectionless UDP</li>
+                <li>Quantified fast retransmissions, head-of-line delay, and PSNR trade-offs</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="networking">
+            <img
+              src="assets/project-network.svg"
+              alt="Diagram showing DNS, TCP 443, TLS 1.3, and HTTP/2 web request flow"
+              width="420"
+              height="180"
+              class="project-thumb"
+            >
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge-coral">Question 2</span>
+                <span class="meta-text">GitHub Pages · tshark · CDP</span>
+              </div>
+              <h3>GitHub.io Deployment &amp; Full-Stack Network Analysis</h3>
+              <p>
+                Deployed this responsive portfolio over GitHub Pages with enforced HTTPS and audited
+                the complete request lifecycle across Anycast DNS resolution, 30-packet ICMP RTT probes,
+                hop-by-hop <code>tracert</code>, and L2–L7 packet captures.
+              </p>
+              <ul class="project-highlights">
+                <li>Verified L2 Gateway MAC vs. L3 end-to-end Anycast IPv4 invariance</li>
+                <li>Cross-referenced TLS 1.3 SNI packets with HTTP/2 browser waterfall timings</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="distributed">
+            <img
+              src="assets/project-distributed.svg"
+              alt="Diagram of HDFS splits, Map stage, Shuffle, and Reduce output"
+              width="420"
+              height="180"
+              class="project-thumb"
+            >
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge-teal">Questions 3 &amp; 4</span>
+                <span class="meta-text">Python · Hadoop 3.3.6 · Spark 3.5.7</span>
+              </div>
+              <h3>MapReduce from Scratch &amp; Hadoop vs. Spark Scaling</h3>
+              <p>
+                Built a decoupled pure-Python MapReduce engine with local-combiner ablations, then
+                benchmarked Hadoop Streaming on HDFS/YARN against PySpark RDD and DataFrame pipelines
+                across multi-scale corpora and iterative caching workloads.
+              </p>
+              <ul class="project-highlights">
+                <li>Verified exact token parity between Unix pipeline, Hadoop, and PySpark</li>
+                <li>Measured disk-shuffle I/O overhead vs. in-memory DAG caching speedup</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="ml">
+            <img
+              src="assets/project-ml.svg"
+              alt="Diagram showing Spark MLlib classifier comparison and confusion matrix"
+              width="420"
+              height="180"
+              class="project-thumb"
+            >
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge-amber">Question 5</span>
+                <span class="meta-text">PySpark MLlib · scikit-learn</span>
+              </div>
+              <h3>Distributed Multiclass Classification with Spark MLlib</h3>
+              <p>
+                Engineered leakage-free <code>pyspark.ml</code> training pipelines comparing Random Forest,
+                Logistic Regression, and Decision Tree classifiers against single-node <code>scikit-learn</code>
+                baselines using materialized lazy-evaluation timing and Macro F1 analysis.
+              </p>
+              <ul class="project-highlights">
+                <li>Isolated JVM &amp; serialization startup cost on small-to-medium datasets</li>
+                <li>Diagnosed inter-class confusion pairs via driver-aggregated matrices</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5-Layer Protocol Stack Summary -->
+    <section class="section section-alt" id="architecture">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">How This Page Reaches Your Browser</span>
+          <h2>Five-Layer Internet Protocol Stack</h2>
+          <p>Encapsulation path observed when fetching <code>https://zevonf.github.io</code> from an XJTLU campus host.</p>
+        </div>
+
+        <ol class="stack-list">
+          <li class="stack-item">
+            <span class="stack-layer">L5 · Application</span>
+            <div class="stack-detail">
+              <strong>DNS (UDP 53) · TLS 1.3 · HTTP/2</strong>
+              <p>Resolves Anycast A/AAAA records, authenticates <code>zevonf.github.io</code> via SNI &amp; CA chain, and multiplexes HTML/CSS/JS/SVG streams over one connection.</p>
+            </div>
+          </li>
+          <li class="stack-item">
+            <span class="stack-layer">L4 · Transport</span>
+            <div class="stack-detail">
+              <strong>TCP Port 443 (3-Way Handshake)</strong>
+              <p>Establishes reliable byte-stream delivery (<code>SYN</code> → <code>SYN-ACK</code> → <code>ACK</code>) with sequence numbers, receive window scaling, and congestion control.</p>
+            </div>
+          </li>
+          <li class="stack-item">
+            <span class="stack-layer">L3 · Network</span>
+            <div class="stack-detail">
+              <strong>IPv4 / IPv6 End-to-End Routing</strong>
+              <p>Source and destination IP addresses remain invariant end-to-end across campus NAT, ISP transit, and Fastly/GitHub Pages Anycast edge nodes (<code>185.199.108–111.153</code>).</p>
+            </div>
+          </li>
+          <li class="stack-item">
+            <span class="stack-layer">L2 · Data Link</span>
+            <div class="stack-detail">
+              <strong>Ethernet II / IEEE 802.11 (Hop-by-Hop MAC)</strong>
+              <p>Frames carry the local Wi-Fi adapter MAC as source and the campus default gateway MAC (resolved via ARP) as destination—rewritten at every Layer-3 router hop.</p>
+            </div>
+          </li>
+          <li class="stack-item">
+            <span class="stack-layer">L1 · Physical</span>
+            <div class="stack-detail">
+              <strong>Wi-Fi 6E RF &amp; Optical Fibre Backbone</strong>
+              <p>Transmits encapsulated bits across wireless access links and international subsea/terrestrial fibre paths toward the nearest GitHub Pages CDN point of presence.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container contact-box">
+        <div>
+          <span class="section-tag">Academic Contact</span>
+          <h2>Get in Touch</h2>
+          <p>
+            Available for academic collaboration in distributed systems, network measurement,
+            and scalable machine learning engineering.
+          </p>
+        </div>
+        <div class="contact-links">
+          <a class="contact-item" href="mailto:Zexu.Feng24@student.xjtlu.edu.cn">
+            <span class="contact-label">University Email</span>
+            <strong>Zexu.Feng24@student.xjtlu.edu.cn</strong>
+          </a>
+          <a class="contact-item" href="https://github.com/ZevonF" target="_blank" rel="noopener noreferrer">
+            <span class="contact-label">GitHub Profile</span>
+            <strong>github.com/ZevonF</strong>
+          </a>
+          <a class="contact-item" href="https://github.com/ZevonF/ZevonF.github.io" target="_blank" rel="noopener noreferrer">
+            <span class="contact-label">Pages Repository</span>
+            <strong>ZevonF/ZevonF.github.io</strong>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Interactive Network Info Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="telemetry-panel" aria-live="polite">
+        <div class="telemetry-head">
+          <strong>Live Browser &amp; Network Telemetry</strong>
+          <span class="telemetry-note">Populated client-side via Navigation Timing API (<code>js/main.js</code>)</span>
+        </div>
+        <div class="telemetry-grid">
+          <div class="telemetry-cell">
+            <span>Origin &amp; Protocol</span>
+            <code id="net-origin">detecting…</code>
+          </div>
+          <div class="telemetry-cell">
+            <span>Transfer Protocol</span>
+            <code id="net-protocol">detecting…</code>
+          </div>
+          <div class="telemetry-cell">
+            <span>Navigation Timing</span>
+            <code id="net-timing">measuring…</code>
+          </div>
+          <div class="telemetry-cell">
+            <span>Viewport &amp; Theme</span>
+            <code id="net-viewport">detecting…</code>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Zexu Feng (Student ID: 2468496) · Xi'an Jiaotong-Liverpool University (XJTLU).</p>
+        <p>Zero external CDN dependencies · Static HTML5 / CSS3 / ES6 · Hosted on GitHub Pages.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
